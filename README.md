@@ -1,5 +1,7 @@
 # Lei nº 4.737, de 1965 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Lei nº 4.737, de 15 de julho de 1965 (institui o Código Eleitoral) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Lei-4737-1965-Codigo-Eleitoral/
